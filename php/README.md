@@ -2,6 +2,8 @@
 
 This PHP package calls Crawlora's hosted BO3.gg API at `https://api.crawlora.net/api/v1`. It exposes 28 endpoints covering Counter-Strike and Valorant matches, teams, players, tournaments, rankings, news, and statistics. It does not call or scrape BO3.gg directly. Requests require a Crawlora API key and use your Crawlora account's service plan.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=bo3-php-playground) · [Sign up](https://crawlora.net/signup?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=bo3-php-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=bo3-php-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=bo3-php-pricing)
+
 ## Install
 
 ```sh

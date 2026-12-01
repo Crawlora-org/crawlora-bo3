@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-bo3"
   spec.version = Crawlora::Bo3::VERSION
   spec.summary = "BO3.gg API client for Crawlora (28 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted BO3.gg API. Covers Counter-Strike and Valorant matches, teams, players, tournaments, rankings, news, and statistics across 28 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted BO3.gg API. Access Counter-Strike and Valorant matches, teams, players, tournaments, rankings, news, and statistics. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"
