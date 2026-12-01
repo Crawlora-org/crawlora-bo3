@@ -1,6 +1,6 @@
 {
   "name": "crawlora/bo3",
-  "description": "Crawlora BO3.gg API client with 28 endpoints for Counter-Strike and Valorant matches, teams, players, tournaments, rankings, news, and statistics",
+  "description": "PHP client for Crawlora's hosted BO3.gg API. Access Counter-Strike and Valorant matches, teams, players, tournaments, rankings, news, and statistics.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -45,6 +45,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=bo3-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-bo3",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=bo3-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-bo3/blob/main/php/README.md"
   }
 }

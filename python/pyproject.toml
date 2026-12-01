@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "crawlora-bo3"
 version = "0.1.0"
-description = "Crawlora BO3.gg API client with 28 endpoints for Counter-Strike and Valorant matches, teams, players, tournaments, rankings, news, and statistics"
+description = "Python client for Crawlora's hosted BO3.gg API. Access Counter-Strike and Valorant matches, teams, players, tournaments, rankings, news, and statistics."
 readme = "README.md"
 keywords = ["crawlora", "api-client", "sdk", "web-scraping", "scraping-api", "bo3", "bo3-gg", "bo3-api", "bo3-gg-api", "bo3-scraper", "bo3-gg-scraper", "bo3-data", "bo3-gg-data", "bo3-teams", "bo3-players", "bo3-tournaments", "bo3-rankings", "bo3-news", "bo3-statistics"]
 requires-python = ">=3.10"

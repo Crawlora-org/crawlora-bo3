@@ -8,7 +8,7 @@
   <version>0.1.0</version>
   <packaging>jar</packaging>
   <name>Crawlora BO3.gg Java Client</name>
-  <description>Java client for Crawlora's hosted BO3.gg API, with Counter-Strike and Valorant matches, teams, players, tournaments, rankings, news, and statistics. Requires a Crawlora API key.</description>
+  <description>Java client for Crawlora's hosted BO3.gg API. Access Counter-Strike and Valorant matches, teams, players, tournaments, rankings, news, and statistics. Requires a Crawlora API key.</description>
   <url>https://crawlora.net/?utm_source=maven-central&amp;utm_medium=referral&amp;utm_campaign=platform-clients&amp;utm_content=bo3-java-homepage</url>
   <licenses><license><name>MIT License</name><url>https://opensource.org/licenses/MIT</url><distribution>repo</distribution></license></licenses>
   <developers><developer><name>Crawlora</name><organization>Crawlora</organization><organizationUrl>https://crawlora.net/?utm_source=maven-central&amp;utm_medium=referral&amp;utm_campaign=platform-clients&amp;utm_content=bo3-java-organization-homepage</organizationUrl></developer></developers>
